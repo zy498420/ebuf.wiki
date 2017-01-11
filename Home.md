@@ -8,6 +8,6 @@ Most is like protobuf. However,
 
 3  direct get every field !
 
-4  The most important is **all the integer field is aligned**!
+4  The most important is **all the integer field is aligned**! The encoding/decoding becomes much quicker with **constant space cost for each message**.
 
 
